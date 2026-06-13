@@ -8,7 +8,6 @@ node_modules/
 .env
 
 
-.vscode/
 
 # Ignore Python bytecode files
 __pycache__/
@@ -22,6 +21,6 @@ __pycache__/
 .venv/
 
 # Ignore build outputs
-Project1.exe
+*.exe
 *.o
 *.obj

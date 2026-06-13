@@ -265,7 +265,7 @@ int main() {
     cout << "Version 1 ms for 5 runs of " << createItem << " takes: " << oneRunMsV1 << '\n';
     cout << "Version 2 ms for 5 runs of " << createItem << " takes: " << oneRunMsV2 << '\n';
 
-    cout << "How many times faster is V2 compared to V1 (V1/V2): " << (oneRunMsV1 / oneRunMsV2) << '\n';
+    cout << "V2 compared to V1 (V1/V2): " << (1 -(oneRunMsV1 / oneRunMsV2)) * 100 << "% faster" << '\n';
 
     return 0;
 }
