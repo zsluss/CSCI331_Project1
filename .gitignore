@@ -1,0 +1,27 @@
+# Ignore node_modules folder
+node_modules/
+
+# Ignore log files
+*.log
+
+# Ignore environment variable files
+.env
+
+
+.vscode/
+
+# Ignore Python bytecode files
+__pycache__/
+
+# Ignore Python tooling caches
+.mypy_cache/
+.pytest_cache/
+
+
+# Ignore Python virtual environment folder
+.venv/
+
+# Ignore build outputs
+Project1.exe
+*.o
+*.obj
